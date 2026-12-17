@@ -1,0 +1,4 @@
+id;deskripsi;nominal;metode
+TRX003;Token listrik;150000.0;Transfer
+TRX001;Pembelian buku;75000.0;QRIS
+TRX002;Pulsa;50000.0;EWallet
